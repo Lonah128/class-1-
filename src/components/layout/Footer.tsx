@@ -11,7 +11,7 @@ const Footer = () => {
               <div className="h-8 w-8 rounded-full bg-secondary flex items-center justify-center">
                 <span className="text-secondary-foreground font-bold text-lg">C</span>
               </div>
-              <span className="text-xl font-serif font-bold">CHRONOS</span>
+              <span className="text-xl font-serif font-bold">Revival Company</span>
             </div>
             <p className="text-primary-foreground/80 text-sm mb-6">
               Crafting exceptional timepieces since 2010. Swiss precision, timeless design.
@@ -60,7 +60,7 @@ const Footer = () => {
           <div>
             <h3 className="font-semibold text-lg mb-4">Company</h3>
             <ul className="space-y-2 text-sm">
-              <li><a href="#" className="text-primary-foreground/80 hover:text-secondary transition-colors">About CHRONOS</a></li>
+              <li><a href="#" className="text-primary-foreground/80 hover:text-secondary transition-colors">About Revival Company</a></li>
               <li><a href="#" className="text-primary-foreground/80 hover:text-secondary transition-colors">Our Craftsmen</a></li>
               <li><a href="#" className="text-primary-foreground/80 hover:text-secondary transition-colors">Sustainability</a></li>
               <li><a href="#" className="text-primary-foreground/80 hover:text-secondary transition-colors">Press</a></li>
@@ -72,7 +72,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-primary-foreground/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/70">
-            <p>&copy; 2024 CHRONOS Watches. All rights reserved.</p>
+            <p>&copy; 2024 Revival Company Watches. All rights reserved.</p>
             <div className="flex gap-6">
               <a href="#" className="hover:text-secondary transition-colors">Privacy Policy</a>
               <a href="#" className="hover:text-secondary transition-colors">Terms of Service</a>

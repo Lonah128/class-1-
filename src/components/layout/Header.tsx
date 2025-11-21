@@ -15,7 +15,7 @@ const Header = () => {
               <div className="h-8 w-8 rounded-full bg-primary flex items-center justify-center">
                 <span className="text-primary-foreground font-bold text-lg">C</span>
               </div>
-              <span className="text-xl font-serif font-bold text-foreground">CHRONOS</span>
+              <span className="text-xl font-serif font-bold text-foreground">Revival Company</span>
             </a>
           </div>
 
