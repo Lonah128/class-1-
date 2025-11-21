@@ -4,55 +4,59 @@ import watch1 from "@/assets/watch-1.jpg";
 import watch2 from "@/assets/watch-2.jpg";
 import watch3 from "@/assets/watch-3.jpg";
 import watch4 from "@/assets/watch-4.jpg";
+import watch5 from "@/assets/watch-5.jpg";
+import watch6 from "@/assets/watch-6.jpg";
+import watch7 from "@/assets/watch-7.jpg";
+import watch8 from "@/assets/watch-8.jpg";
 
 const products = [
   {
     image: watch1,
-    name: "Chronograph Elite",
+    name: "Rose Gold Chronograph",
     price: "$2,450",
-    description: "Automatic movement, sapphire crystal"
+    description: "Automatic movement, sapphire crystal, grey dial"
   },
   {
     image: watch2,
-    name: "Minimalist Rose",
+    name: "Minimalist Silver",
     price: "$890",
-    description: "Quartz precision, Italian leather"
+    description: "Quartz precision, mesh steel bracelet"
   },
   {
     image: watch3,
-    name: "Sport Titanium",
+    name: "Sport Diver Pro",
     price: "$3,200",
-    description: "Dive-ready, ceramic bezel"
+    description: "300m water resistant, orange accents"
   },
   {
     image: watch4,
-    name: "Heritage Pilot",
+    name: "Heritage Aviator",
     price: "$1,950",
-    description: "Vintage design, modern movement"
+    description: "Bronze case, vintage cream dial"
   },
   {
-    image: watch1,
-    name: "GMT Master",
-    price: "$2,850",
-    description: "Dual time zone, 200m water resistant"
+    image: watch5,
+    name: "Skeleton Tourbillon",
+    price: "$8,850",
+    description: "Visible movement, platinum case"
   },
   {
-    image: watch2,
-    name: "Elegance Classic",
-    price: "$1,200",
-    description: "Dress watch, ultra-slim profile"
+    image: watch6,
+    name: "Diamond Elegance",
+    price: "$5,200",
+    description: "Mother of pearl, diamond bezel"
   },
   {
-    image: watch3,
-    name: "Racing Chrono",
+    image: watch7,
+    name: "GMT Explorer",
     price: "$3,650",
-    description: "Tachymeter, carbon fiber dial"
+    description: "Dual timezone, blue bezel insert"
   },
   {
-    image: watch4,
-    name: "Bronze Aviator",
-    price: "$2,100",
-    description: "Patina finish, luminous hands"
+    image: watch8,
+    name: "Racing Chronograph",
+    price: "$4,100",
+    description: "Carbon fiber dial, titanium case"
   }
 ];
 
