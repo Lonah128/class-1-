@@ -57,6 +57,15 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        navy: "hsl(var(--navy-deep))",
+        bronze: "hsl(var(--bronze))",
+        burgundy: "hsl(var(--burgundy))",
+        cream: "hsl(var(--cream))",
+        charcoal: "hsl(var(--charcoal))",
+      },
+      fontFamily: {
+        serif: ['Playfair Display', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
